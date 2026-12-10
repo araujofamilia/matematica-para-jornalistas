@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemática para jornalistas | 18 calculadoras para a apuração</title>
+    <meta name="description" content="Planilha gratuita com 18 calculadoras prontas para checar números na apuração jornalística: percentuais, inflação, taxas por habitante, médias, margem de erro, desemprego, PIB, Lei de Benford e mais.">
+    <link rel="canonical" href="https://araujofamilia.github.io/matematica-para-jornalistas/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Artur Araujo">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://araujofamilia.github.io/matematica-para-jornalistas/">
+    <meta property="og:title" content="Matemática para jornalistas | 18 calculadoras para a apuração">
+    <meta property="og:description" content="Planilha gratuita com 18 calculadoras prontas para checar números na apuração jornalística: percentuais, inflação, taxas por habitante, médias, margem de erro, desemprego, PIB, Lei de Benford e mais.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Matemática para jornalistas | 18 calculadoras para a apuração">
+    <meta name="twitter:description" content="Planilha gratuita com 18 calculadoras prontas para checar números na apuração jornalística: percentuais, inflação, taxas por habitante, médias, margem de erro, desemprego, PIB, Lei de Benford e mais.">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #EEEEEE;
+            --card: #FFFFFF;
+            --ink: #12141C;
+            --muted: #5A6474;
+            --accent: #00776E;
+            --accent-strong: #005B54;
+            --accent-soft: #E7F2F0;
+            --line: #D6D6D6;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            background-image: radial-gradient(rgba(0, 0, 0, 0.07) 1px, transparent 1px);
+            background-size: 22px 22px;
+            color: var(--ink);
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 2.5rem;
+        }
+
+        .tagline {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 0.55em;
+            height: 1em;
+            background: var(--accent);
+            margin-left: 0.35em;
+            vertical-align: text-bottom;
+            animation: blink 1.1s steps(1) infinite;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .cursor { animation: none; }
+        }
+
+        h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+            line-height: 1.15;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            margin-bottom: 2rem;
+            max-width: 660px;
+        }
+
+        .subtitle a, .intro a, footer a {
+            color: var(--accent-strong);
+            text-underline-offset: 2px;
+        }
+
+        .meta {
+            font-size: 0.9rem;
+            color: var(--muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .changelog {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            background: var(--accent-soft);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            padding: 0.5rem 0.9rem;
+            font-size: 0.82rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .changelog-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.66rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-strong);
+            background: var(--card);
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+        }
+
+        .hit-counter-inline {
+            margin-left: 0.4rem;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .hit-counter-inline img {
+            vertical-align: middle;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .stat {
+            display: flex;
+            flex-direction: column;
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 1rem 1.5rem;
+        }
+
+        .stat-number {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 1.9rem;
+            font-weight: 600;
+            color: var(--accent);
+            line-height: 1.2;
+            margin-bottom: 0.3rem;
+        }
+
+        .stat-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.68rem;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            max-width: 200px;
+        }
+
+        .intro {
+            margin-bottom: 1.5rem;
+            max-width: 720px;
+        }
+
+        .toolbar {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        #search-input {
+            width: 100%;
+            padding: 0.8rem;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            color: var(--ink);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            background: var(--bg);
+        }
+
+        #search-input::placeholder {
+            color: #9AA5B1;
+        }
+
+        #search-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(0, 119, 110, 0.15);
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.8rem;
+        }
+
+        .chip {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.74rem;
+            padding: 0.35rem 0.8rem;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: var(--bg);
+            color: var(--ink);
+            cursor: pointer;
+        }
+
+        .chip:hover {
+            border-color: var(--accent);
+        }
+
+        .chip[aria-pressed="true"] {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .chip:focus-visible, a:focus-visible, .back-to-top:focus-visible {
+            outline: 3px solid rgba(0, 119, 110, 0.4);
+            outline-offset: 2px;
+        }
+
+        .grupo {
+            margin-bottom: 3rem;
+        }
+
+        .grupo h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            padding-bottom: 0.5rem;
+            margin-bottom: 0.5rem;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .grupo-desc {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .caso {
+            background: var(--card);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--line);
+            border-left: 3px solid var(--accent);
+            border-radius: 8px;
+            scroll-margin-top: 1rem;
+        }
+
+        .caso:target {
+            box-shadow: 0 0 0 3px rgba(0, 119, 110, 0.28);
+        }
+
+        .caso h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.12rem;
+            font-weight: 600;
+            line-height: 1.35;
+            margin-bottom: 0.8rem;
+        }
+
+        .caso p {
+            margin-bottom: 0.8rem;
+        }
+
+        .case-meta {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 0.6rem;
+        }
+
+        .case-meta a, .case-sources a, .caso p a {
+            color: var(--accent-strong);
+            text-underline-offset: 2px;
+        }
+
+        .case-meta a:hover, .case-sources a:hover, .caso p a:hover, .subtitle a:hover, .intro a:hover, footer a:hover {
+            color: var(--accent);
+        }
+
+        .caso .case-sources {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 0;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 2rem;
+            color: var(--muted);
+        }
+
+        .fecho {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        footer {
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--line);
+            font-size: 0.9rem;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--accent);
+            color: #FFFFFF;
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .back-to-top:hover {
+            opacity: 0.85;
+        }
+
+        .back-to-top.show {
+            display: flex;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .stat-number {
+                font-size: 1.5rem;
+            }
+        }
+        .cta { display: inline-block; background: var(--accent); color: #FFFFFF; font-family: 'Space Grotesk', sans-serif; font-weight: 600; padding: 0.75rem 1.2rem; border-radius: 8px; text-decoration: none; margin: 0.4rem 0 0.6rem; }
+        .cta:hover { background: var(--accent-strong); }
+        .como-usar { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1.5rem; margin-bottom: 2rem; }
+        .como-usar h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.25rem; font-weight: 600; margin-bottom: 0.8rem; }
+        .como-usar ul { margin: 0.4rem 0 0.8rem 1.2rem; }
+        .como-usar li { margin-bottom: 0.35rem; }
+        .cel { display: inline-block; padding: 0 0.4rem; border-radius: 4px; font-weight: 600; }
+        .cel-amarela { background: #FFF2B3; }
+        .cel-verde { background: #CDEFD6; }
+        .dica { border-left: 3px solid var(--accent); padding-left: 0.9rem; color: var(--ink); }
+        .leia-tambem, .autor { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; }
+        .leia-tambem { border-left: 3px solid var(--accent); }
+        .leia-tambem .rotulo, .autor .rotulo { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-strong); margin-bottom: 0.5rem; }
+        .leia-tambem h3, .autor h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; font-weight: 600; margin-bottom: 0.6rem; }
+        .leia-tambem p, .autor p { margin-bottom: 0.8rem; }
+        .leia-tambem p:last-child, .autor p:last-child { margin-bottom: 0; }
+        .leia-tambem a, .autor a, .meta a { color: var(--accent-strong); text-underline-offset: 2px; }
+        .leia-tambem a:hover, .autor a:hover, .meta a:hover { color: var(--accent); }
+
+            .historico { margin-left: 1.2rem; }
+        .historico li { margin-bottom: 0.45rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="tagline">Calculadoras · apuração com números<span class="cursor" aria-hidden="true"></span></div>
+            <h1>Matemática para jornalistas</h1>
+            <p class="subtitle">Matemática e estatística como ferramenta de apuração: checar um número numa matéria, uma estatística numa fala, uma comparação num release, um gráfico que circula. Uma planilha gratuita com 18 calculadoras prontas, cada uma com um exemplo real de reportagem.</p>
+            <div class="meta"><strong><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/professorarturaraujo/">Artur Araújo</a></strong> · Jornalismo, PUC-Campinas<br>Planilha publicada em 9 de agosto de 2026 · Página publicada em 10 de dezembro de 2026</div>
+            <div class="changelog">
+                <span class="changelog-label">O que mudou</span>
+                10 de dezembro de 2026: primeira edição desta página, com as 18 calculadoras da versão de 8 de dezembro da planilha.
+                <span class="hit-counter-inline">
+                    <img src="https://hits.sh/araujofamilia.github.io/matematica-para-jornalistas.svg?style=flat-square&amp;label=leituras&amp;color=0e1420&amp;labelColor=00776e" alt="Número de leituras desta página" width="70" height="20" loading="lazy">
+                </span>
+            </div>
+            <div class="hero-stats"><div class="stat"><div class="stat-number" id="stat-calc">...</div><div class="stat-label">Calculadoras</div></div><div class="stat"><div class="stat-number" id="stat-temas">...</div><div class="stat-label">Temas</div></div><div class="stat"><div class="stat-number">8</div><div class="stat-label">Versões da planilha</div></div></div>
+        </header>
+
+        <main>
+            <section class="como-usar" id="como-usar">
+                <h2>Como usar</h2>
+                <a class="cta" target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk">Abrir a planilha</a>
+                <p>Para trabalhar com seus números, use <strong>Arquivo &gt; Fazer uma cópia</strong>. O original fica protegido e continua recebendo calculadoras novas.</p>
+                <ul>
+                    <li><span class="cel cel-amarela">Células amarelas</span> são as de entrada: digite seus números só nelas.</li>
+                    <li><span class="cel cel-verde">Células verdes</span> são os resultados, calculados sozinhos. Não digite nelas.</li>
+                    <li>O texto em cinza explica quando usar cada cálculo e como ler o resultado.</li>
+                    <li>Cada calculadora já vem preenchida com um exemplo real de reportagem. Troque pelos seus dados.</li>
+                </ul>
+                <p class="dica">Número absoluto sem contexto não é informação. Pergunte sempre: em relação a quê? Por habitante? Descontada a inflação?</p>
+            </section>
+
+            <div class="toolbar" role="search">
+                <input type="text" id="search-input" placeholder="Buscar por conta, tema ou palavra" aria-label="Buscar">
+                <div class="chips" id="chips" aria-label="Filtrar por tema"></div>
+            </div>
+            <div id="no-results" class="no-results hidden">Nada corresponde à busca e ao filtro escolhidos. Apague a busca ou escolha Todos.</div>
+
+            <section class="grupo" id="calculadoras">
+                <h2>As calculadoras</h2>
+                <p class="grupo-desc">Numeradas como as abas da planilha. Os números 16 e 19 estão reservados para calculadoras em preparo.</p>
+                <article class="caso" id="calc-1" data-tipo="Básicos">
+                    <div class="case-meta">Aba 1 · Básicos</div>
+                    <h3>1. Percentuais</h3>
+                    <p>Parte do todo, variação entre dois valores, aumento e desconto. É a conta que aparece em quase toda apuração com números.</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=2113206702">Abrir a aba 1 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-2" data-tipo="Economia">
+                    <div class="case-meta">Aba 2 · Economia</div>
+                    <h3>2. Inflação</h3>
+                    <p>Crescimento real, descontada a inflação, e correção de valores antigos. Evita chamar de "aumento recorde" o que só acompanhou os preços.</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=245258842">Abrir a aba 2 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-3" data-tipo="Básicos">
+                    <div class="case-meta">Aba 3 · Básicos</div>
+                    <h3>3. Por habitante</h3>
+                    <p>Taxas por 100 mil habitantes, para comparar com justiça cidades de tamanhos diferentes.</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=262628795">Abrir a aba 3 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-4" data-tipo="Básicos">
+                    <div class="case-meta">Aba 4 · Básicos</div>
+                    <h3>4. Médias e medianas</h3>
+                    <p>Média de séries mensais, média e mediana de listas, e os casos em que a média engana.</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=1816083476">Abrir a aba 4 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-5" data-tipo="Checagem">
+                    <div class="case-meta">Aba 5 · Checagem</div>
+                    <h3>5. Frequência</h3>
+                    <p>"Um crime a cada X minutos" e projeções: o clássico do jornalismo policial, com a conta feita do jeito certo.</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=617904515">Abrir a aba 5 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-6" data-tipo="Básicos">
+                    <div class="case-meta">Aba 6 · Básicos</div>
+                    <h3>6. Datas e tempo</h3>
+                    <p>Diferença entre datas, idades exatas e cálculo de horas.</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=74333483">Abrir a aba 6 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-7" data-tipo="Economia">
+                    <div class="case-meta">Aba 7 · Economia</div>
+                    <h3>7. Crescimento anual</h3>
+                    <p>Taxa média anual entre dois pontos no tempo, para população, orçamento ou qualquer série.</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=1232212758">Abrir a aba 7 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-8" data-tipo="Economia">
+                    <div class="case-meta">Aba 8 · Economia</div>
+                    <h3>8. Juros</h3>
+                    <p>Juros simples e compostos, para matérias de economia e de finanças pessoais.</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=1188451957">Abrir a aba 8 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-9" data-tipo="Básicos">
+                    <div class="case-meta">Aba 9 · Básicos</div>
+                    <h3>9. Regra de 3</h3>
+                    <p>Proporções diretas para qualquer conversão.</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=1610189548">Abrir a aba 9 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-10" data-tipo="Pesquisas e eleições">
+                    <div class="case-meta">Aba 10 · Pesquisas e eleições</div>
+                    <h3>10. Margem de erro</h3>
+                    <p>Margem de erro de pesquisa eleitoral a partir do tamanho da amostra.</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=314207419">Abrir a aba 10 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-11" data-tipo="Básicos">
+                    <div class="case-meta">Aba 11 · Básicos</div>
+                    <h3>11. Potências e raízes</h3>
+                    <p>Exponenciação, raízes de qualquer grau e fatorial.</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=1101542961">Abrir a aba 11 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-12" data-tipo="Serviços e saúde">
+                    <div class="case-meta">Aba 12 · Serviços e saúde</div>
+                    <h3>12. Vazão e volume</h3>
+                    <p>Converte percentual de reservatório em hectômetros cúbicos e litros, transforma metros cúbicos por segundo em volume por dia e calcula autonomia e litros por habitante.</p>
+                    <p><strong>Caso que motivou:</strong> o Sistema Cantareira fechou julho de 2026 com 36,67% do volume útil e seguiu na faixa de alerta em agosto (ANA e SP Águas).</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=674580682">Abrir a aba 12 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-13" data-tipo="Serviços e saúde">
+                    <div class="case-meta">Aba 13 · Serviços e saúde</div>
+                    <h3>13. Letalidade e mortalidade</h3>
+                    <p>Taxa de letalidade (óbitos sobre casos), mortalidade na população, a faixa criada pelos óbitos em investigação e o teste de sensibilidade do denominador.</p>
+                    <p><strong>Caso que motivou:</strong> o estado de São Paulo chegou a 58.683 casos confirmados de dengue e 42 óbitos em 2026, com outros 30 óbitos em investigação (Secretaria de Estado da Saúde, boletim de 6/9/2026).</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=422092409">Abrir a aba 13 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-14" data-tipo="Economia">
+                    <div class="case-meta">Aba 14 · Economia</div>
+                    <h3>14. Desemprego e ocupação</h3>
+                    <p>Taxa de desocupação com o denominador certo (a força de trabalho), nível da ocupação, taxa de participação, a simulação da taxa que cai sem vaga nova e a taxa composta de subutilização.</p>
+                    <p><strong>Caso que motivou:</strong> a PNAD Contínua do trimestre junho a agosto de 2026, com desocupação de 5,3%, 103,5 milhões de ocupados e 15,0 milhões de subutilizados (IBGE, 29/9/2026).</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=26812233">Abrir a aba 14 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-15" data-tipo="Checagem">
+                    <div class="case-meta">Aba 15 · Checagem</div>
+                    <h3>15. Lei de Benford</h3>
+                    <p>Teste do primeiro dígito: confere se uma lista de valores (despesas, notas fiscais, repasses) segue o padrão das listas reais e aponta por qual dígito começar a apuração. É indício, não prova.</p>
+                    <p><strong>Caso que motivou:</strong> o vídeo "O dígito que denuncia a fraude", de Guilherme Favaron, sobre o uso da regra em auditoria. O exemplo da aba é simulado.</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=15001">Abrir a aba 15 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-17" data-tipo="Pesquisas e eleições">
+                    <div class="case-meta">Aba 17 · Pesquisas e eleições</div>
+                    <h3>17. Votos válidos e abstenção</h3>
+                    <p>O percentual que elege (sobre os votos válidos), o mesmo resultado sobre o comparecimento e sobre o eleitorado, abstenção, brancos e nulos, e a conta de volta a partir de um percentual publicado.</p>
+                    <p><strong>Caso que motivou:</strong> o 2º turno presidencial de 25/10/2026, com 51,79% dos votos válidos para o eleito e abstenção de 19,22% (TSE e TRE-SP).</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=1942251723">Abrir a aba 17 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-18" data-tipo="Serviços e saúde">
+                    <div class="case-meta">Aba 18 · Serviços e saúde</div>
+                    <h3>18. Ocupação e lotação</h3>
+                    <p>Taxa de ocupação (pacientes sobre leitos), excedente, a diferença entre "X% de ocupação" e "X% acima da capacidade", quantas pessoas cada leitura implica e a conta de volta a partir do excedente.</p>
+                    <p><strong>Caso que motivou:</strong> o pronto-socorro adulto do SUS do Hospital PUC-Campinas informou ocupação de 410% em 26/11/2026, e parte da imprensa publicou "410% acima da capacidade".</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=1880960631">Abrir a aba 18 na planilha</a></p>
+                </article>
+                <article class="caso" id="calc-20" data-tipo="Economia">
+                    <div class="case-meta">Aba 20 · Economia</div>
+                    <h3>20. Taxas do PIB</h3>
+                    <p>Encadeia taxas trimestrais num número-índice, converte taxa trimestral em anualizada (e faz a volta), põe lado a lado as quatro taxas do mesmo PIB e separa a variação em reais da variação em volume.</p>
+                    <p><strong>Caso que motivou:</strong> o PIB do 3º trimestre de 2026, que variou -0,4% contra o trimestre anterior, 1,1% contra o mesmo trimestre de 2025, 2,0% em quatro trimestres e 1,9% no ano (IBGE, 2/12/2026).</p>
+                    <p class="case-sources"><a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=679220080">Abrir a aba 20 na planilha</a></p>
+                </article>
+            </section>
+
+            <section class="grupo" id="historico">
+                <h2>Histórico da planilha</h2>
+                <p class="grupo-desc">A planilha só cresce: nenhuma calculadora antiga é removida nem alterada.</p>
+                <ul class="historico">
+                    <li><strong>8 de dezembro de 2026:</strong> entrou a aba 20, Taxas do PIB. O número 19 está reservado para Risco relativo e risco absoluto.</li>
+                    <li><strong>1º de dezembro de 2026:</strong> entrou a aba 18, Ocupação e lotação.</li>
+                    <li><strong>26 de novembro de 2026:</strong> entrou a aba 17, Votos válidos e abstenção. O número 16 está reservado para Estoque, fluxo e dívida/PIB.</li>
+                    <li><strong>21 de novembro de 2026:</strong> entrou a aba 15, Lei de Benford.</li>
+                    <li><strong>25 de outubro de 2026:</strong> entrou a aba 14, Desemprego e ocupação.</li>
+                    <li><strong>25 de setembro de 2026:</strong> entrou a aba 13, Letalidade e mortalidade.</li>
+                    <li><strong>25 de agosto de 2026:</strong> entrou a aba 12, Vazão e volume.</li>
+                    <li><strong>9 de agosto de 2026:</strong> versão inicial, com a aba de índice e 11 calculadoras (de percentuais a potências e raízes).</li>
+                </ul>
+            </section>
+
+            <aside class="leia-tambem" aria-label="Leia também">
+                <div class="rotulo">Leia também</div>
+                <h3>Onde achar os números para fazer as contas</h3>
+                <p>O Guia de Fontes Digitais para Jornalismo reúne as bases públicas de onde saem os dados (IBGE, saúde, eleições, orçamento) e os percursos de apuração que usam estas calculadoras.</p>
+                <p><a target="_blank" rel="noopener noreferrer" href="https://araujofamilia.github.io/guia-fontes-digitais/guia-fontes-digitais.html">Ver o Guia de Fontes Digitais</a></p>
+            </aside>
+
+            <section class="autor" id="sobre-o-autor">
+                <div class="rotulo">Sobre o autor</div>
+                <h2>Artur Araújo</h2>
+                <p>Jornalista desde 1986 e professor de Jornalismo na PUC-Campinas desde 2004. Mestre em Ciências da Comunicação pela USP, formado em Comunicação Social pela PUC-Rio. As calculadoras nasceram da sala de aula e de casos reais de apuração, e cada uma entra na planilha a partir de um número que circulou errado ou fácil de errar.</p>
+                <p><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/professorarturaraujo/">Conversar no LinkedIn</a></p>
+            </section>
+
+            <p class="fecho">Sugestões de calculadora, sempre com o caso que motivou, são bem-vindas.</p>
+        </main>
+
+        <footer>
+            <p>Matemática para jornalistas · par do <a target="_blank" rel="noopener noreferrer" href="https://araujofamilia.github.io/guia-fontes-digitais/guia-fontes-digitais.html">Guia de Fontes Digitais</a> · Artur Araújo</p>
+            <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">↑</button>
+        </footer>
+    </div>
+
+    <script>
+        const items = Array.from(document.querySelectorAll('.caso'));
+        document.getElementById('stat-calc').textContent = items.length;
+        document.getElementById('stat-temas').textContent = new Set(items.map(c => c.dataset.tipo)).size;
+        const normaliza = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        items.forEach(c => { c.dataset.texto = normaliza(c.textContent); });
+        const busca = document.getElementById('search-input');
+        const vazio = document.getElementById('no-results');
+        let tipoAtivo = 'Todos';
+        function filtrar() {
+            const q = normaliza(busca.value.trim());
+            let visiveis = 0;
+            items.forEach(c => {
+                const passa = (tipoAtivo === 'Todos' || c.dataset.tipo === tipoAtivo) && (!q || c.dataset.texto.includes(q));
+                c.classList.toggle('hidden', !passa);
+                if (passa) visiveis++;
+            });
+            vazio.classList.toggle('hidden', visiveis > 0);
+        }
+        const chips = document.getElementById('chips');
+        ['Todos', ...new Set(items.map(c => c.dataset.tipo))].forEach(tipo => {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'chip';
+            b.textContent = tipo;
+            b.setAttribute('aria-pressed', tipo === 'Todos' ? 'true' : 'false');
+            b.addEventListener('click', () => {
+                tipoAtivo = tipo;
+                chips.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+                filtrar();
+            });
+            chips.appendChild(b);
+        });
+        busca.addEventListener('input', filtrar);
+        const topo = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => { topo.classList.toggle('show', window.pageYOffset > 300); });
+        topo.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    </script>
+</body>
+</html>
