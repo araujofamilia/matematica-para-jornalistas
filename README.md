@@ -23,6 +23,8 @@ Para usar: Arquivo > Fazer uma cópia. O original fica protegido.
 
 As rodadas ficam na pasta [rodadas](rodadas), uma por arquivo, da mais recente para a mais antiga.
 
-| Data | Tema |
-|------|------|
-| (em breve) | |
+| Data | Tema | Calculadora |
+|------|------|-------------|
+| 10/12/2026 | [Arredondamento e precisão falsa](rodadas/2026-12-10-arredondamento-e-precisao-falsa.md) | 21 |
+| 03/12/2026 | [Risco relativo contra risco absoluto](rodadas/2026-12-03-risco-relativo-contra-risco-absoluto.md) | 19 |
+| 26/11/2026 | [Estoque contra fluxo, juros compostos, dívida e PIB](rodadas/2026-11-26-estoque-fluxo-juros-divida-pib.md) | 16 |
