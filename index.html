@@ -120,6 +120,31 @@
             margin-bottom: 1.5rem;
         }
 
+        .changelog-atual,
+        .changelog-anteriores,
+        .changelog-contador {
+            flex-basis: 100%;
+            line-height: 1.55;
+        }
+
+        .changelog-anteriores summary {
+            cursor: pointer;
+            color: var(--accent-strong);
+            font-weight: 600;
+        }
+
+        .changelog-anteriores p {
+            margin-top: 0.75rem;
+        }
+
+        .changelog-contador {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            color: var(--muted, #666);
+        }
+
         .changelog-label {
             font-family: 'JetBrains Mono', monospace;
             font-size: 0.66rem;
@@ -406,10 +431,12 @@
             <div class="meta"><strong><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/professorarturaraujo/">Artur Araújo</a></strong> · Jornalismo, PUC-Campinas<br>Planilha publicada em 9 de agosto de 2026 · Página publicada em 10 de dezembro de 2026 · Atualizada em 11 de dezembro de 2026</div>
             <div class="changelog">
                 <span class="changelog-label">O que mudou</span>
-                11 de dezembro de 2026: entraram as calculadoras 16, 19 e 21, cada uma com o texto da rodada que a originou.
-                <span class="hit-counter-inline">
+                <div class="changelog-atual">11 de dezembro de 2026: entraram as calculadoras 16, 19 e 21, cada uma com o texto da rodada que a originou.</div>
+                <div class="changelog-contador">
+                    <span class="hit-counter-inline">
                     <img src="https://hits.sh/araujofamilia.github.io/matematica-para-jornalistas.svg?style=flat-square&amp;label=leituras&amp;color=0e1420&amp;labelColor=00776e" alt="Número de leituras desta página" width="70" height="20" loading="lazy">
-                </span>
+                    </span>
+                </div>
             </div>
             <div class="hero-stats"><div class="stat"><div class="stat-number" id="stat-calc">...</div><div class="stat-label">Calculadoras</div></div><div class="stat"><div class="stat-number" id="stat-temas">...</div><div class="stat-label">Temas</div></div><div class="stat"><div class="stat-number">9</div><div class="stat-label">Versões da planilha</div></div></div>
         </header>
