@@ -25,6 +25,7 @@ As rodadas ficam na pasta [rodadas](rodadas), uma por arquivo, da mais recente p
 
 | Data | Tema | Calculadora |
 |------|------|-------------|
+| 19/12/2026 | [Quanto vale uma casa na amostra](rodadas/2026-12-19-quanto-vale-uma-casa-na-amostra.md) | 24 |
 | 15/12/2026 | [Falso positivo e taxa-base](rodadas/2026-12-15-falso-positivo-e-taxa-base.md) | 23 |
 | 10/12/2026 | [Arredondamento e precisão falsa](rodadas/2026-12-10-arredondamento-e-precisao-falsa.md) | 21 |
 | 03/12/2026 | [Risco relativo contra risco absoluto](rodadas/2026-12-03-risco-relativo-contra-risco-absoluto.md) | 19 |
