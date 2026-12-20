@@ -175,3 +175,5 @@ Caso comentado no blog: [Deu positivo. Qual a chance de ser câncer?](https://pr
 (publicação em 21 de dezembro de 2026). Sobre o bloco D:
 [A norma que proíbe punir aluno só pelo detector de IA](https://professorarturaraujo.com/?p=4658)
 (16 de dezembro de 2026).
+
+Autoria: Artur Vasconcellos Araujo, Jornalismo, PUC-Campinas. Lattes: http://lattes.cnpq.br/9595280289906682 · ORCID: https://orcid.org/0009-0000-2811-7380
