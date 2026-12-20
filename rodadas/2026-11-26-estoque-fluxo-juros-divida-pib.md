@@ -355,3 +355,5 @@ blocos:
 - **D) A dívida estabiliza? (r contra g).** Entram dívida sobre PIB, juro real, crescimento real e
   primário realizado; saem o primário que estabiliza pela fórmula s = d × (r − g) ÷ (1 + g), a
   diferença contra o realizado, e a trajetória da razão em 5 e em 10 anos.
+
+Autoria: Artur Vasconcellos Araujo, Jornalismo, PUC-Campinas. Lattes: http://lattes.cnpq.br/9595280289906682 · ORCID: https://orcid.org/0009-0000-2811-7380
