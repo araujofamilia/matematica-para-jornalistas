@@ -109,3 +109,5 @@ Caso comentado no blog: [Quanto vale uma casa na amostra do Censo](https://profe
 ---
 
 *Texto produzido com apoio de IA, sob supervisão do professor Artur Araújo.*
+
+Autoria: Artur Vasconcellos Araujo, Jornalismo, PUC-Campinas. Lattes: http://lattes.cnpq.br/9595280289906682 · ORCID: https://orcid.org/0009-0000-2811-7380
