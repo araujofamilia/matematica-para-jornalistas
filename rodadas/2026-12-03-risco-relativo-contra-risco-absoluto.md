@@ -269,3 +269,5 @@ Quando a matéria só traz o relativo, use o bloco E para descobrir o que ela n�
 *Projeto "Matemática para jornalistas", professor Artur Araújo, Jornalismo da PUC-Campinas. Todas as
 contas deste texto foram refeitas em código. Os dados do ensaio STAREE foram conferidos no comunicado
 oficial da Sociedade Europeia de Cardiologia em 3 de dezembro de 2026.*
+
+Autoria: Artur Vasconcellos Araujo, Jornalismo, PUC-Campinas. Lattes: http://lattes.cnpq.br/9595280289906682 · ORCID: https://orcid.org/0009-0000-2811-7380
