@@ -48,12 +48,12 @@ a taxa, que o aumento foi de uma morte.
 
 ### Passo 1: da taxa de volta às pessoas
 
-| Ano | Nascidos vivos (dados preliminares) | Conta | Mortes maternas |
+| Ano | Nascidos vivos (dados definitivos) | Conta | Mortes maternas |
 |---|---|---|---|
-| 2024 | 71.374 | 40,6 x 71.374 ÷ 100.000 | 29 |
-| 2025 | 68.051 | 44,1 x 68.051 ÷ 100.000 | 30 |
+| 2024 | 71.358 | 40,6 x 71.358 ÷ 100.000 | 29 |
+| 2025 | 68.064 | 44,1 x 68.064 ÷ 100.000 | 30 |
 
-**Prova dos nove:** 29 ÷ 71.374 x 100.000 = 40,63 e 30 ÷ 68.051 x 100.000 = 44,08. As duas taxas publicadas
+**Prova dos nove:** 29 ÷ 71.358 x 100.000 = 40,64 e 30 ÷ 68.064 x 100.000 = 44,08. As duas taxas publicadas
 reaparecem.
 
 ### Passo 2: o tamanho da alta
@@ -61,7 +61,7 @@ reaparecem.
 | Com que números | Conta | Alta |
 |---|---|---|
 | Taxas arredondadas | 44,1 ÷ 40,6 | 8,6% |
-| Números inteiros | 44,08 ÷ 40,63 | 8,5% |
+| Números inteiros | 44,08 ÷ 40,64 | 8,5% |
 
 ### Passo 3: quem empurrou a taxa
 
@@ -70,9 +70,9 @@ Duas coisas mudaram juntas. Para saber o peso de cada uma, muda-se uma de cada v
 | Se só isto tivesse mudado | Conta | A taxa subiria |
 |---|---|---|
 | As mortes | 30 ÷ 29 | 3,4% |
-| Os nascimentos | 71.374 ÷ 68.051 | 4,9% |
+| Os nascimentos | 71.358 ÷ 68.064 | 4,8% |
 
-As duas partes não se somam (3,4 e 4,9 dão 8,3, não 8,5), porque uma porcentagem incide sobre a outra, como nos
+As duas partes não se somam (3,4 e 4,8 dão 8,2, não 8,5), porque uma porcentagem incide sobre a outra, como nos
 juros compostos. Para que somem o todo, usa-se o logaritmo, uma função que transforma multiplicação em soma. O
 resultado: **42% da alta vem da morte a mais e 58% vem da queda dos nascimentos.**
 
@@ -80,7 +80,7 @@ resultado: **42% da alta vem da morte a mais e 58% vem da queda dos nascimentos.
 
 Contagens pequenas balançam sozinhas. Uma contagem de 30 é compatível, com 95% de confiança, com um valor de
 fundo entre 20 e 43 (intervalo de Poisson, a conta usada para eventos raros). Se a taxa de 2024 tivesse
-continuado, seriam esperadas 27,6 mortes em 2025, bem dentro da faixa. Passar de 29 para 30 não mostra piora
+continuado, seriam esperadas 27,7 mortes em 2025, bem dentro da faixa. Passar de 29 para 30 não mostra piora
 nem melhora.
 
 ### Passo 5: o controle, na mesma nota
@@ -89,8 +89,8 @@ A mortalidade infantil cubana foi de 7,1 para 9,9 por mil nascidos vivos.
 
 | Ano | Conta | Mortes de menores de um ano |
 |---|---|---|
-| 2024 | 7,1 x 71.374 ÷ 1.000 | cerca de 507 |
-| 2025 | 9,9 x 68.051 ÷ 1.000 | cerca de 674 |
+| 2024 | 7,1 x 71.358 ÷ 1.000 | cerca de 507 |
+| 2025 | 9,9 x 68.064 ÷ 1.000 | cerca de 674 |
 
 São umas 167 mortes a mais com menos bebês nascendo. Aqui o número de cima cresceu de verdade. Duas taxas da mesma
 nota subiram por motivos diferentes, e só a conta mostra qual é qual.
@@ -157,7 +157,7 @@ em 2022 e a estimativa em 2025 põe essa diferença dentro do resultado.
 
 - **Para quem lê a notícia:** "subiu 9%" pede duas perguntas: quantos casos a mais, e o grupo ficou do mesmo
 tamanho? Se a resposta for "um" e "não, encolheu", a notícia é outra.
-- **Para quem cobre saúde:** a queda dos nascimentos em Cuba (90.449 em 2023, 71.374 em 2024, 68.051 em 2025) é
+- **Para quem cobre saúde:** a queda dos nascimentos em Cuba (90.449 em 2023, 71.358 em 2024, 68.064 em 2025) é
 notícia por si, e estava escondida no denominador.
 - **Para quem cobra o poder público:** toda taxa oficial deve vir com população, ano e fonte. Sem isso, duas taxas
 do mesmo órgão podem não ser comparáveis.
@@ -166,12 +166,17 @@ do mesmo órgão podem não ser comparáveis.
 
 | Sabe-se | Não se sabe |
 |---|---|
-| As taxas e os nascimentos que o MINSAP divulgou | os números definitivos: os dados são preliminares |
-| Que a diferença foi de uma morte, segundo o MINSAP | por que o MINSAP fala em 3.108 nascimentos a menos, se a diferença entre os totais divulgados é de 3.323 |
-| Que 29 e 30 reproduzem as taxas publicadas | qual é a taxa certa de 2024: um documento da OPAS traz 40,6 na tabela e 44,8 no texto |
+| As taxas de 40,6 e 44,1, mantidas nos anuários definitivos do MINSAP | se o registro de mortes está completo: todos os números saem do próprio governo cubano |
+| Que a diferença foi de uma morte, segundo o MINSAP | o número de mortes de 2024 publicado como tal: aqui, as 29 foram deduzidas da taxa (as 30 de 2025 constam do anuário, segundo a revista Alas Tensas) |
+| Que 29 e 30 reproduzem as taxas publicadas | de onde saiu a taxa de 44,8 para 2024 que aparece numa frase de um documento da OPAS, cuja tabela traz 40,6 |
 | Que a mortalidade infantil cresceu em casos | quanto do resultado do Enamed é melhora e quanto é mudança de regra |
 
-O terceiro item muda a manchete: 44,8 por 100 mil seriam 32 mortes em 2024, e a taxa de 2025 teria **caído**. Com
+**Preliminar contra definitivo.** Os primeiros totais do MINSAP foram 71.374 nascimentos em 2024 e 68.051 em 2025, e a nota de janeiro de 2026 falou em
+3.108 a menos, quando a diferença entre os dois totais era de 3.323. Os definitivos são 71.358 e 68.064, 3.294 a menos. Com uns ou
+com outros, a alta é de 8,5% e 58% dela vem dos nascimentos.
+
+**Uma frase que viraria a manchete.** Ficamos com 40,6 porque é o número do anuário definitivo, do escritório de estatística cubano e
+da tabela da OPAS. Se valesse o outro, 44,8 por 100 mil seriam 32 mortes em 2024, e a taxa de 2025 teria **caído**. Com
 números pequenos, três registros decidem se o ano foi de alta ou de queda.
 
 **O que não concluir:** que a saúde materna em Cuba vai bem, nem que piorou por causa desse número. A conta diz só
@@ -184,7 +189,7 @@ que essa variação, sozinha, não sustenta nenhuma das duas frases.
 **Frases certas**
 
 - "A taxa passou de 40,6 para 44,1 por 100 mil nascidos vivos, o que corresponde a uma morte a mais (de 29 para
-30), num ano em que nasceram 4,7% menos bebês."
+30), num ano em que nasceram 4,6% menos bebês."
 - "O percentual de formandos abaixo da proficiência caiu de cerca de 33% para 26,6%, mas a regra de quem entra na
 conta mudou."
 - "O plano quer 60 mestres por 100 mil habitantes, o que significa dobrar o número de titulados por ano."
@@ -208,7 +213,7 @@ acaso.
 ### Para a sala de aula
 
 1. **A taxa sem dono.** A turma recebe "1.571 casos, 1,4 por 100 mil" e descobre qual população foi usada.
-2. **Uma morte, nove por cento.** Em duplas, refazer a conta com 29, 30, 71.374 e 68.051 e escrever duas
+2. **Uma morte, nove por cento.** Em duplas, refazer a conta com 29, 30, 71.358 e 68.064 e escrever duas
 manchetes: uma com a taxa, outra com o que aconteceu. Qual informa mais?
 3. **O grupo mudou.** Com os números do Enamed, decidir se dá para escrever "a formação médica melhorou" e o que
 seria preciso pedir ao Inep.
@@ -234,7 +239,10 @@ problema foi tratado com a mortalidade infantil dos municípios mineiros (Assun�
 **Dados**
 
 - MINSAP. [2025 en Cuba: un año de intensos desafíos para la salud materno-infantil](https://salud.msp.gob.cu/2025-en-cuba-un-ano-de-intensos-desafios-para-la-salud-materno-infantil), janeiro de 2026.
-- Cubadebate. [Cuba cerró el 2024 con una tasa de mortalidad infantil de 7.1](http://www.cubadebate.cu/especiales/2025/01/03/cuba-cerro-el-2024-con-una-tasa-de-mortalidad-infantil-de-7-1-por-cada-mil-nacidos-vivos/), 3/1/2025 (71.374 nascidos vivos).
+- Cubadebate. [Cuba cerró el 2024 con una tasa de mortalidad infantil de 7.1](http://www.cubadebate.cu/especiales/2025/01/03/cuba-cerro-el-2024-con-una-tasa-de-mortalidad-infantil-de-7-1-por-cada-mil-nacidos-vivos/), 3/1/2025 (dados preliminares: 71.374 nascidos vivos).
+- MINSAP. [Anuario Estadístico de Salud 2024](https://files.sld.cu/dne/files/2025/09/AES-2024-para-sitio-3.pdf) (taxa de 40,6) e [Indicadores básicos 2024](https://files.sld.cu/dne/files/2025/11/Indicad-B%C3%A1s-2024.pdf) (71.358 nascidos vivos), 2025; consultados por trechos.
+- MINSAP. [Anuario Estadístico de Salud 2025](https://files.sld.cu/dne/files/2026/10/AES-18-10-26.-Versi%C3%B3n-electr%C3%B3nica.pdf), outubro de 2026 (taxa de 44,1); consultado por trechos.
+- Alas Tensas. [El desafío de parir en Cuba](https://alastensas.com/observatorio/el-desafio-de-parir-en-cuba-las-mujeres-detras-de-la-crisis-demografica/), dezembro de 2026 (30 mortes maternas e 68.064 nascimentos em 2025).
 - Cubanet. [Cuba: aumenta tasa de mortalidad materna y disminuyen nacimientos](https://www.cubanet.org/cuba-aumenta-tasa-de-mortalidad-materna-y-disminuyen-nacimientos/), janeiro de 2025 (90.449 nascimentos em 2023).
 - Organização Pan-Americana da Saúde. [Documento sobre a situação de saúde em Cuba](https://www.paho.org/sites/default/files/2026/04/phsa-cuba-es-revised-033126.pdf), revisão de 31/3/2026.
 - Diario de Cuba. [Embarazos de riesgo, cesáreas tardías y muertes](https://diariodecuba.com/cuba/1792512070_69412.html), 2026 (a alta de 8,6%).
