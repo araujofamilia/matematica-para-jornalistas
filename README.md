@@ -25,6 +25,7 @@ As rodadas ficam na pasta [rodadas](rodadas), uma por arquivo, da mais recente p
 
 | Data | Tema | Calculadora |
 |------|------|-------------|
+| 29/12/2026 | [Calor, média e recorde](rodadas/2026-12-29-calor-media-e-recorde.md) | 27 |
 | 24/12/2026 | [Denominador e taxa](rodadas/2026-12-24-denominador-e-taxa.md) | 26 |
 | 22/12/2026 | [Quantas pessoas cabem](rodadas/2026-12-22-quantas-pessoas-cabem.md) | 25 |
 | 19/12/2026 | [Quanto vale uma casa na amostra](rodadas/2026-12-19-quanto-vale-uma-casa-na-amostra.md) | 24 |
