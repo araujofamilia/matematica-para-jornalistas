@@ -3,8 +3,8 @@
 *Rodada de 31 de dezembro de 2026. Matemática para jornalistas, Prof. Artur Araújo, Jornalismo da
 PUC-Campinas.*
 
-Camada didática da calculadora 2. Aqui estão o conceito, a conta passo a passo com a inflação oficial, a escolha
-da janela e do índice, o que o arredondamento permite afirmar, as referências e a calculadora correspondente.
+Camada didática das calculadoras 2 e 28. Aqui estão o conceito, a conta passo a passo com a inflação oficial, a escolha
+da janela e do índice, o que o arredondamento permite afirmar, as referências e as calculadoras correspondentes.
 
 ---
 
@@ -161,10 +161,17 @@ Metadados conferidos; os textos não foram lidos na íntegra para esta rodada, c
 
 ---
 
-## 10. A calculadora
+## 10. As calculadoras
 
 Aba **2. Inflação** da planilha [Matemática para jornalistas](https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=245258842): crescimento real pela divisão, correção de valor
 antigo e inflação acumulada a partir das taxas mensais.
+
+Aba **28. Real ou nominal**, na [mesma planilha](https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=951020860), em seis blocos: (A) o real publicado fecha, com a folga do
+arredondamento; (B) que janela de inflação usar; (C) o índice muda a manchete; (D) o recorde é nominal ou real; (E)
+setor contra PIB; (F) frase pronta. Células amarelas são entrada, verdes são resultado.
+
+Caso comentado no blog: [O mínimo subiu 7,5% ou 2,5%?](https://professorarturaraujo.com/?p=5006)
+(publicação em 19 de janeiro de 2027).
 
 ---
 
