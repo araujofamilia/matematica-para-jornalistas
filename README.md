@@ -25,6 +25,7 @@ As rodadas ficam na pasta [rodadas](rodadas), uma por arquivo, da mais recente p
 
 | Data | Tema | Calculadora |
 |------|------|-------------|
+| 31/12/2026 | [Valor nominal contra valor real](rodadas/2026-12-31-valor-nominal-contra-real.md) | 2 |
 | 29/12/2026 | [Calor, média e recorde](rodadas/2026-12-29-calor-media-e-recorde.md) | 27 |
 | 24/12/2026 | [Denominador e taxa](rodadas/2026-12-24-denominador-e-taxa.md) | 26 |
 | 22/12/2026 | [Quantas pessoas cabem](rodadas/2026-12-22-quantas-pessoas-cabem.md) | 25 |
