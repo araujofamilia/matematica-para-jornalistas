@@ -172,20 +172,50 @@ inverso também vale, e é como razões de dívida explodem em economias que enc
 Quando uma manchete traz uma cifra enorme que resulta de somar muitos anos:
 
 ```
-Período somado de 2027 a 2099:
-  2099 - 2027 + 1 = 73 anos
+Pacote de corte de gastos de novembro de 2024, anunciado como
+"economia de R$ 327 bilhões de 2025 a 2030".
 
-Uma cifra de R$ 98 bilhões somada nesse período:
-  98 / 73 = R$ 1,34 bilhão por ano, em média
+Período somado de 2025 a 2030:
+  2030 - 2025 + 1 = 6 anos
 
-E se a hipótese embutida for reajuste real de 1,5% ao ano:
-  1,015 ^ 73 = 2,965
-ou seja, a base quase triplica no horizonte, e é essa hipótese
-que carrega o resultado.
+Tabela do governo, em R$ bilhões (soma exata: 326,9):
+  2025  30,5
+  2026  41,2
+  2027  49,2
+  2028  57,5
+  2029  68,6
+  2030  79,9
+
+Média por ano:
+  326,9 / 6 = R$ 54,5 bilhões
+
+Mas a parcela cresce:
+  79,9 / 30,5 = 2,6
+ou seja, o último ano vale 2,6 vezes o primeiro, e o primeiro
+fica em pouco mais da metade da média.
 ```
 
-**A pergunta de apuração em cinco palavras: esse número é de que ano?** Se a resposta for "de 2027 a
-2099", a cifra que interessa ao leitor é a média anual, e o percentual sobre o estoque já existente.
+A tabela é do Poder Executivo, reproduzida na
+[nota da Consultoria de Orçamentos do Senado de 4 de dezembro de 2024](https://www2.senado.leg.br/jspui/bitstream/id/864020/1/NI_medidas_fortalecimento_regra_fiscal.pdf).
+A imprensa publicou R$ 30,6 bilhões, R$ 41,3 bilhões e o total de R$ 327 bilhões, que são
+arredondamentos da mesma tabela.
+
+**A pergunta de apuração em cinco palavras: esse número é de que ano?** Se a resposta for "de 2025 a
+2030", a cifra que interessa ao leitor é a de cada ano, e a média anual quando a tabela não existir.
+
+**A segunda pergunta: é soma simples ou valor presente?** Aqui é soma simples: cada ano entra pelo
+valor cheio. Valor presente é outra conta. Cada parcela futura é encolhida por uma taxa (a taxa de
+desconto) antes de entrar na soma, porque dinheiro de daqui a décadas vale menos que o de hoje. É como
+perguntar quanto seria preciso guardar hoje para pagar uma conta de 2099. Numa cifra a valor presente,
+dividir pelo número de anos não dá o que sai do caixa por ano: peça à fonte a taxa de desconto e os
+valores ano a ano.
+
+*Atualização de 1º de janeiro de 2027: o exemplo desta conta era a estimativa de que o novo teto do
+MEI elevaria o déficit atuarial da Previdência em até R$ 98 bilhões, de 2027 a 2099 (cálculo de
+Rogério Nagamine Costanzi, publicado na imprensa em 6 de novembro de 2026). A fonte informa que essa
+cifra é valor presente, e o texto a dividia por 73 anos como se fosse soma simples. A conta foi
+trocada por uma soma simples de verdade. O erro foi apontado por um colega jornalista, na revisão
+das fórmulas da planilha.*
 
 ### Conta 7, períodos de durações diferentes não se comparam direto
 
@@ -349,7 +379,7 @@ blocos:
   em pontos percentuais e a variação relativa em por cento.
 
 - **C) Cifra somada em muitos anos.** Entram ano inicial, ano final, cifra total e uma hipótese de
-  reajuste real; saem os anos somados, a média anual, o valor do primeiro e do último ano e quantas
+  crescimento da parcela; saem os anos somados, a média anual, o valor do primeiro e do último ano e quantas
   vezes a parcela cresce no período.
 
 - **D) A dívida estabiliza? (r contra g).** Entram dívida sobre PIB, juro real, crescimento real e
