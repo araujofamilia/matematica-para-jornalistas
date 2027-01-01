@@ -118,17 +118,22 @@ estimativa pelo Censo muda a casa decimal. O Anuário está certo: usou o grupo 
 ### O grupo mudou de regra: o Enamed
 
 No exame dos formandos de Medicina, 7.130 dos 26.801 avaliados em 2026 (26,6%) ficaram abaixo da proficiência,
-contra cerca de 33% dos 39.005 de 2025. Mas em 2025 entravam alunos do 11º semestre, e em 2026 só os do 12º.
+contra 12.827 dos 39.258 inscritos em 2025 (32,7%). Mas em 2025 entravam alunos do 11º semestre, e em 2026 só os do 12º.
 
 | Passo | Conta | Resultado |
 |---|---|---|
-| Não proficientes em 2025 | 39.005 x 0,33 | cerca de 12,9 mil |
-| Queda em pessoas | 7.130 ÷ 12.872 | cerca de 45% a menos |
-| Queda do grupo avaliado | 26.801 ÷ 39.005 | 31% a menos |
-| Parte da queda em pessoas explicada só pelo grupo menor | (39.005 menos 26.801) x 0,33 ÷ 5.742 | cerca de 70% |
+| Não proficientes em 2025 | 39.258 inscritos menos 26.431 proficientes | 12.827 |
+| Percentual de 2025 | 12.827 ÷ 39.258 | 32,7% |
+| Queda em pessoas | 7.130 ÷ 12.827 | cerca de 44% a menos |
+| Queda do grupo avaliado | 26.801 ÷ 39.258 | cerca de 32% a menos |
+| Parte da queda em pessoas explicada só pelo grupo menor | (39.258 menos 26.801) x 0,327 ÷ 5.697 | cerca de 71% |
 
 O percentual melhorou uns 6 pontos. Pode ser curso melhor, pode ser turma mais perto do diploma, podem ser as duas
 coisas: com o que foi publicado não dá para separar. Falta o resultado de 2025 só do 12º semestre.
+
+*Correção de 1º de janeiro de 2027: a versão anterior usava "cerca de 33%" de 39.005, a base que a imprensa publicou em
+dezembro de 2026. Uma apresentação do Inep traz 39.258 inscritos junto com o número exato de proficientes, e as contas
+foram refeitas com ela. A conclusão é a mesma.*
 
 ### Meta em taxa traduzida em gente: o Plano Nacional de Educação
 
@@ -190,7 +195,7 @@ que essa variação, sozinha, não sustenta nenhuma das duas frases.
 
 - "A taxa passou de 40,6 para 44,1 por 100 mil nascidos vivos, o que corresponde a uma morte a mais (de 29 para
 30), num ano em que nasceram 4,6% menos bebês."
-- "O percentual de formandos abaixo da proficiência caiu de cerca de 33% para 26,6%, mas a regra de quem entra na
+- "O percentual de formandos abaixo da proficiência caiu de 32,7% para 26,6%, mas a regra de quem entra na
 conta mudou."
 - "O plano quer 60 mestres por 100 mil habitantes, o que significa dobrar o número de titulados por ano."
 
@@ -252,6 +257,7 @@ problema foi tratado com a mortalidade infantil dos municípios mineiros (Assun�
 - A Gazeta (Folhapress). [Brasil tem 212,6 milhões de habitantes, diz IBGE](https://www.agazeta.com.br/brasil/brasil-tem-2126-milhoes-de-habitantes-diz-ibge-0824), agosto de 2024 (210,9 milhões projetados para 2022).
 - Gazeta do Povo. [Um em cada quatro formandos em medicina fica abaixo do nível esperado no Enamed](https://www.gazetadopovo.com.br/republica/um-em-cada-quatro-formandos-em-medicina-fica-abaixo-do-nivel-esperado-no-enamed/), dezembro de 2026.
 - Agência Gov. [Enamed: divulgadas avaliação dos cursos de Medicina e medidas de supervisão](https://agenciagov.ebc.com.br/noticias/202601/enamed-divulgadas-avaliacao-dos-cursos-de-medicina-e-medidas-de-supervisao), janeiro de 2026 (67% de proficientes em 2025).
+- Inep. [Apresentação sobre o Enamed 2025](https://abmes.org.br/arquivos/documentos/Inep_SIGIES_ABRAFI_2026-site-abmes.pdf), 2026 (39.258 inscritos e 26.431 proficientes, tabela por categoria administrativa).
 - [Lei 15.388, de 14 de abril de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm) (Plano Nacional de Educação).
 - Agência Brasil. [Pós-graduação brasileira quase triplica em pouco mais de duas décadas](https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pos-graduacao-brasileira-quase-triplica-em-pouco-mais-de-duas-decadas), dezembro de 2026.
 
