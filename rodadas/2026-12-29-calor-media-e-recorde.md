@@ -142,7 +142,11 @@ O zero da escala Celsius é só o ponto em que a água congela, escolhido por co
 
 - Aba 27 da planilha, "Calor, média e recorde": https://docs.google.com/spreadsheets/d/1jrfcCP99HSOesn4piZw5RLjGw7lv5gr2wSgcwee_IOk/edit#gid=1166814184
 - Blocos: A) anomalia e nível de aviso; B) dois termômetros e o recorde da série; C) chance de recorde por acaso, com tabela de 5 a 100 anos; D) por que não se compara Celsius em porcentagem; E) frase pronta.
-- O caso comentado no blog entra depois, com publicação prevista para 4 de maio de 2027.
+- Caso comentado no blog, a partir de 1º de junho de 2027: https://professorarturaraujo.com/2027/06/01/recorde-de-calor-qual-estacao-campinas/
+
+## Atualização de 1º de janeiro de 2027
+
+O recorde de dezembro do Cepagri caiu três dias depois do caso acima. Em 29/12/2026, a estação marcou 36,7 °C, segundo o Hora Campinas (https://horacampinas.com.br/forno-se-repete-e-campinas-supera-35-graus/), acima dos 36,59 °C de 8/12/2012. A tabela oficial de dezembro ainda não estava no site do Cepagri em 1º/1/2027. O caso completo está no Apuração com apuro: https://araujofamilia.github.io/apuracao-com-apuro/#qual-termometro
 
 ---
 
